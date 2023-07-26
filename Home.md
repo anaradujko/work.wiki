@@ -15,8 +15,4 @@
 
 [anaradujko@gmail.com](mailto:anaradujko@gmail.com)
 
-<div allign="left">
- <a href="https://www.youtube.com/watch?v=K4TOrB7at0Y">
-  <img src="https://img.youtube.com/vi/K4TOrB7at0Y/o.jpg" style="width:100%;">
- </a>
-</div>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/K4TOrB7at0Y/0.jpg)](https://www.youtube.com/watch?v=K4TOrB7at0Y)
