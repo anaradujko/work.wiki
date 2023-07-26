@@ -1,6 +1,7 @@
-# Heading 1
+# Table of contents
 
-Here is my text.
+1. [My topic title](#heading-2)
+2. [My topic subtitle](#heading-2)
 
 | Information type | Description |
 --- | --- 
@@ -8,10 +9,6 @@ Here is my text.
 | Talk | Provide instructional information. |
 | Reference | Provide additional information. |
 
-## Heading 2 
-
-![](https://github.com/anaradujko/work/blob/main/20943892.jpg)
-
-### Heading 3
+### Heading 2
 
 [anaradujko@gmail.com](mailto:anaradujko@gmail.com)
