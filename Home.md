@@ -1,0 +1,13 @@
+# Heading 1
+
+Here is my text.
+
+| Information type | Description |
+--- | --- 
+| Concept | Provide conceptual information. |
+| Talk | Provide instructional information. |
+| Reference | Provide additional information. |
+
+## Heading 2 
+
+### Heading 3
